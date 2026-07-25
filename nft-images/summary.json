@@ -1,0 +1,45 @@
+{
+  "method": "Primary: Background trait (visual rarity colors). Secondary: other-trait frequency score. Quotas filled matching BG first; Common topped up from unused higher-BG leftovers.",
+  "total": 1000,
+  "counts": {
+    "mythic": 5,
+    "legendary": 25,
+    "epic": 50,
+    "rare": 120,
+    "uncommon": 250,
+    "common": 550
+  },
+  "bgMatchRate": {
+    "mythic": 1.0,
+    "legendary": 1.0,
+    "epic": 1.0,
+    "rare": 1.0,
+    "uncommon": 1.0,
+    "common": 0.8
+  },
+  "bgComposition": {
+    "mythic": {
+      "Mythic": 5
+    },
+    "legendary": {
+      "Legendary": 25
+    },
+    "epic": {
+      "Epic": 50
+    },
+    "rare": {
+      "Rare": 120
+    },
+    "uncommon": {
+      "Uncommon": 250
+    },
+    "common": {
+      "Common": 440,
+      "Legendary": 23,
+      "Epic": 32,
+      "Rare": 30,
+      "Mythic": 3,
+      "Uncommon": 22
+    }
+  }
+}
